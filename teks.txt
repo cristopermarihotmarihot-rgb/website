@@ -1,0 +1,8 @@
+html -> struktur dari suatu web (kerangka)
+css  -> sudah bisa menampilkan tampilan tertentu (animasi gerakan,warna, dll)
+react js -> mirip seperti css tetapi lebih lengkap
+php -> ini kau bisa jadi universal
+
+tambahan
+mysql -> database nya website
+cookies
